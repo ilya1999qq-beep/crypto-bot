@@ -1,7 +1,9 @@
-2026-12-07 09:10:08 INFO    bot.runner: single pass started at 09:10 UTC
-2026-12-07 09:10:11 INFO    bot.strategy: BTCUSDT: score=48.1 action=long position=None
-2026-12-07 09:10:11 INFO    bot.paper: paper opened Buy BTCUSDT qty=0.0092 at 48574.3 sl=48039.0 tp=49393.7
-2026-12-07 09:10:12 INFO    bot.strategy: ETHUSDT: score=18.2 action=hold position=None
-2026-12-07 09:10:12 INFO    bot.strategy: SOLUSDT: score=39.9 action=long position=None
-2026-12-07 09:10:12 INFO    bot.paper: paper opened Buy SOLUSDT qty=7.19 at 62.49 sl=61.89 tp=63.71
-2026-12-07 09:10:13 INFO    bot.runner: single pass finished
+2026-12-07 22:47:06 INFO    bot.runner: single pass started at 22:47 UTC
+2026-12-07 22:47:08 INFO    bot.paper: paper BTCUSDT closed by SL at 48039.0, pnl=-5.37
+2026-12-07 22:47:08 INFO    bot.paper: paper SOLUSDT closed by SL at 61.89, pnl=-4.76
+2026-12-07 22:47:08 INFO    bot.runner: reconciled exchange-closed position BTCUSDT pnl=-5.369181180000027
+2026-12-07 22:47:09 INFO    bot.runner: reconciled exchange-closed position SOLUSDT pnl=-4.761146100000011
+2026-12-07 22:47:09 INFO    bot.strategy: BTCUSDT: score=31.8 action=hold position=None
+2026-12-07 22:47:09 INFO    bot.strategy: ETHUSDT: score=14.1 action=hold position=None
+2026-12-07 22:47:10 INFO    bot.strategy: SOLUSDT: score=-7.5 action=hold position=None
+2026-12-07 22:47:10 INFO    bot.runner: single pass finished
