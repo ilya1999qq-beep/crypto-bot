@@ -1,5 +1,6 @@
-2026-12-09 18:08:33 INFO    bot.runner: single pass started at 18:08 UTC
-2026-12-09 18:08:36 INFO    bot.strategy: BTCUSDT: score=-4.3 action=hold position=None
-2026-12-09 18:08:36 INFO    bot.strategy: ETHUSDT: score=10.6 action=hold position=None
-2026-12-09 18:08:36 INFO    bot.strategy: SOLUSDT: score=6.4 action=hold position=None
-2026-12-09 18:08:36 INFO    bot.runner: single pass finished
+2026-12-10 07:34:49 INFO    bot.runner: single pass started at 07:34 UTC
+2026-12-10 07:34:51 INFO    bot.strategy: BTCUSDT: score=-46.9 action=short position=None
+2026-12-10 07:34:51 INFO    bot.paper: paper opened Sell BTCUSDT qty=0.0092 at 48528.1 sl=48901.3 tp=47952.7
+2026-12-10 07:34:52 INFO    bot.strategy: ETHUSDT: score=-4.2 action=hold position=None
+2026-12-10 07:34:52 INFO    bot.strategy: SOLUSDT: score=-26.4 action=hold position=None
+2026-12-10 07:34:52 INFO    bot.runner: single pass finished
