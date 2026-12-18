@@ -1,5 +1,7 @@
-2026-12-18 20:39:57 INFO    bot.runner: single pass started at 20:39 UTC
-2026-12-18 20:40:00 INFO    bot.strategy: BTCUSDT: score=9.8 action=hold position=None
-2026-12-18 20:40:00 INFO    bot.strategy: ETHUSDT: score=33.1 action=hold position=Buy
-2026-12-18 20:40:01 INFO    bot.strategy: SOLUSDT: score=11.1 action=hold position=None
-2026-12-18 20:40:01 INFO    bot.runner: single pass finished
+2026-12-18 23:53:28 INFO    bot.runner: single pass started at 23:53 UTC
+2026-12-18 23:53:30 INFO    bot.paper: paper ETHUSDT closed by TP at 1519.7, pnl=8.54
+2026-12-18 23:53:30 INFO    bot.runner: reconciled exchange-closed position ETHUSDT pnl=8.542128889999988
+2026-12-18 23:53:30 INFO    bot.strategy: BTCUSDT: score=12.5 action=hold position=None
+2026-12-18 23:53:31 INFO    bot.strategy: ETHUSDT: score=30.6 action=hold position=None
+2026-12-18 23:53:31 INFO    bot.strategy: SOLUSDT: score=6.2 action=hold position=None
+2026-12-18 23:53:31 INFO    bot.runner: single pass finished
