@@ -1,7 +1,5 @@
-2026-12-20 15:50:17 INFO    bot.runner: single pass started at 15:50 UTC
-2026-12-20 15:50:19 INFO    bot.paper: paper BTCUSDT closed by SL at 46569.4, pnl=-2.90
-2026-12-20 15:50:19 INFO    bot.runner: reconciled exchange-closed position BTCUSDT pnl=-2.9016875850000425
-2026-12-20 15:50:19 INFO    bot.strategy: BTCUSDT: score=-25.0 action=hold position=None
-2026-12-20 15:50:20 INFO    bot.strategy: ETHUSDT: score=-24.8 action=hold position=None
-2026-12-20 15:50:20 INFO    bot.strategy: SOLUSDT: score=-8.5 action=hold position=None
-2026-12-20 15:50:20 INFO    bot.runner: single pass finished
+2026-12-20 19:41:07 INFO    bot.runner: single pass started at 19:41 UTC
+2026-12-20 19:41:09 INFO    bot.strategy: BTCUSDT: score=24.9 action=hold position=None
+2026-12-20 19:41:10 INFO    bot.strategy: ETHUSDT: score=14.2 action=hold position=None
+2026-12-20 19:41:10 INFO    bot.strategy: SOLUSDT: score=25.2 action=hold position=None
+2026-12-20 19:41:10 INFO    bot.runner: single pass finished
