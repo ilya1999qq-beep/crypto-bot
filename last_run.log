@@ -1,5 +1,5 @@
-2026-12-19 21:49:03 INFO    bot.runner: single pass started at 21:49 UTC
-2026-12-19 21:49:05 INFO    bot.strategy: BTCUSDT: score=30.4 action=hold position=None
-2026-12-19 21:49:05 INFO    bot.strategy: ETHUSDT: score=18.9 action=hold position=None
-2026-12-19 21:49:06 INFO    bot.strategy: SOLUSDT: score=32.9 action=hold position=None
-2026-12-19 21:49:06 INFO    bot.runner: single pass finished
+2026-12-20 00:14:33 INFO    bot.runner: single pass started at 00:14 UTC
+2026-12-20 00:14:35 INFO    bot.strategy: BTCUSDT: score=8.3 action=hold position=None
+2026-12-20 00:14:36 INFO    bot.strategy: ETHUSDT: score=24.6 action=hold position=None
+2026-12-20 00:14:36 INFO    bot.strategy: SOLUSDT: score=23.6 action=hold position=None
+2026-12-20 00:14:36 INFO    bot.runner: single pass finished
