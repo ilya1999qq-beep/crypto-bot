@@ -1,8 +1,8 @@
-2026-12-25 08:04:44 INFO    bot.runner: single pass started at 08:04 UTC
-2026-12-25 08:04:47 INFO    bot.strategy: BTCUSDT: score=46.0 action=hold position=Buy
-2026-12-25 08:04:47 INFO    bot.strategy: ETHUSDT: score=40.6 action=long position=None
-2026-12-25 08:04:47 INFO    bot.runner: cannot open ETHUSDT: достигнут лимит открытых позиций (2)
-2026-12-25 08:04:47 INFO    bot.strategy: SOLUSDT: score=42.5 action=hold position=Buy
-2026-12-25 08:04:47 INFO    bot.paper: paper BTCUSDT closed by TP at 49964.6, pnl=5.11
-2026-12-25 08:04:47 INFO    bot.paper: paper SOLUSDT closed by TP at 62.04, pnl=5.57
-2026-12-25 08:04:47 INFO    bot.runner: single pass finished
+2026-12-25 15:40:30 INFO    bot.runner: single pass started at 15:40 UTC
+2026-12-25 15:40:33 INFO    bot.runner: reconciled exchange-closed position BTCUSDT pnl=5.105470824999974
+2026-12-25 15:40:33 INFO    bot.runner: reconciled exchange-closed position SOLUSDT pnl=5.574019500000002
+2026-12-25 15:40:33 INFO    bot.strategy: BTCUSDT: score=0.5 action=hold position=None
+2026-12-25 15:40:34 INFO    bot.strategy: ETHUSDT: score=-1.4 action=hold position=None
+2026-12-25 15:40:34 INFO    bot.strategy: SOLUSDT: score=-45.2 action=short position=None
+2026-12-25 15:40:34 INFO    bot.runner: SOLUSDT in cooldown, skipping entry
+2026-12-25 15:40:34 INFO    bot.runner: single pass finished
